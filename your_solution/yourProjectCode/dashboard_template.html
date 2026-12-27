@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חדר הבקרה: צוות הטיולים של נועה</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#17222d;--soft:#5d6b79;--line:#dde3e9;--main:#0f6e78;--ok:#1f7a4d;--bad:#b3362c;--warn:#a86400}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Segoe UI",Arial,sans-serif}
+header{background:var(--main);color:#fff;padding:26px 16px;text-align:center}
+header h1{margin:0;font-size:1.7rem} header p{margin:6px 0 0;opacity:.9}
+main{max-width:920px;margin:0 auto;padding:16px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 16px}
+button[aria-pressed=true]{background:var(--main);border-color:var(--main);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+h2{font-size:1.15rem;margin:0 0 10px} h3{font-size:1rem;margin:14px 0 6px}
+.soft{color:var(--soft)}
+.badge{display:inline-block;border-radius:999px;padding:2px 12px;color:#fff;font-size:.85rem}
+.bar{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:var(--ok)} .bar i.over{background:var(--bad)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.event{border-inline-start:5px solid var(--main);background:var(--bg);border-radius:8px;padding:8px 12px;margin:8px 0}
+.event.veto{border-color:var(--bad)} .event.approve{border-color:var(--ok)}
+.event.revise,.event.escalate{border-color:var(--warn)}
+</style>
+</head>
+<body>
+<header><h1>🧭 חדר הבקרה</h1><p>צוות הטיולים של נועה: מה תוכנן, מי פסל, ומה תוקן</p></header>
+<main><div class="tabs" id="tabs"></div><div id="view"></div></main>
+<script>
+const D = __DATA__;
+const AGENT = {travel_agent:'🧳 סוכן הנסיעות', logistics:'✈️ לוגיסטיקה', itinerary:'🗺️ מסלול', auditor:'🛡️ בקרה'};
+const ACTION = {propose:'הצעה', veto:'פסילה', revise:'תיקון', approve:'אישור', escalate:'פנייה לנועה'};
+const RELAX = {budget:'חריגה מהתקציב', abroad_only:'יעד בארץ', everyone_travels:'לא כולם נוסעים', passport:'בלי כלל הדרכון'};
+let current = 0, option = 0, timer = null;
+
+function h(tag, props, ...kids){
+  const e = Object.assign(document.createElement(tag), props || {});
+  e.append(...kids.flat(Infinity).filter(k => k !== null && k !== undefined));
+  return e;
+}
+const money = n => Math.round(n).toLocaleString('en-US') + ' ₪';
+const date = d => d.split('-').reverse().slice(0,2).join('.');
+const pick = (label, on, act) => h('button', {onclick: act, ariaPressed: String(on)}, label);
+const row = (a, b) => h('div', {className:'row'}, h('span', {}, a), h('span', {className:'soft'}, b));
+const card = (title, ...kids) => h('section', {className:'card'}, h('h2', {}, title), ...kids);
+
+function replay(s){
+  const list = h('div'), count = h('span', {className:'soft'});
+  let shown = 0;
+  const add = () => {
+    const e = s.trace[shown++];
+    list.append(h('div', {className:'event ' + e.action},
+      h('b', {}, (AGENT[e.agent] || e.agent) + ' · ' + ACTION[e.action] + ' · סבב ' + e.round),
+      h('div', {}, e.summary)));
+    count.textContent = ' ' + shown + ' מתוך ' + s.trace.length;
+    if (shown === s.trace.length) clearInterval(timer);
+  };
+  const play = () => { clearInterval(timer); list.textContent = ''; shown = 0; add(); timer = setInterval(add, 800); };
+  const all = () => { clearInterval(timer); while (shown < s.trace.length) add(); };
+  return card('🎬 שידור חוזר של הצוות',
+    h('div', {className:'tabs'}, h('button', {onclick: play}, '▶ הפעלה'), h('button', {onclick: all}, 'הצגת הכול'), count), list);
+}
+
+function render(){
+  clearInterval(timer);
+  const s = D.scenarios[current], p = s.options[option], c = p.computed;
+  const who = ids => ids.length === Object.keys(s.names).length ? 'כולם' : ids.map(i => s.names[i]).join(', ');
+  document.getElementById('tabs').replaceChildren(...D.scenarios.map((x, i) =>
+    pick(x.title, i === current, () => { current = i; option = 0; render(); })));
+  const ok = s.status === 'feasible';
+  const view = [card(s.title,
+    h('span', {className:'badge', style:'background:var(' + (ok ? '--ok' : '--bad') + ')'}, ok ? 'אפשרי' : 'אי אפשר לעמוד בכל הדרישות'),
+    h('p', {}, s.story))];
+  if (!ok) view.push(card('✋ שאלה לנועה', h('p', {}, s.question),
+    h('h3', {}, 'מה לא מתקיים'), h('ul', {}, s.violated.map(v => h('li', {}, v))),
+    h('div', {className:'tabs'}, s.options.map((o, i) =>
+      pick(RELAX[o.relaxes[0]] + ': ' + D.dest[o.destination] + ', ' + money(o.computed.total), i === option, () => { option = i; render(); })))));
+  view.push(card('💰 תקציב: ' + D.dest[p.destination],
+    h('div', {}, money(c.total) + ' מתוך ' + money(s.budget)),
+    h('div', {className:'bar'}, h('i', {className: c.total > s.budget ? 'over' : '', style:'width:' + Math.min(100, 100 * c.total / s.budget) + '%'})),
+    h('h3', {}, 'לפי מטייל'),
+    Object.entries(c.per_traveler).map(([i, v]) => row(s.names[i], money(v) + (s.caps[i] ? ' (תקרה ' + money(s.caps[i]) + ')' : '')))));
+  view.push(card('🧳 תחבורה ולינה',
+    p.transport.map(t => row(D.items[t.transport_id], date(t.date) + ' · ' + who(t.traveler_ids))),
+    p.lodging.map(l => l.rooms.map(r => row(D.items[l.hotel_id], who(r.traveler_ids))))));
+  view.push(card('🗓️ מסלול יומי', p.days.map(d => [h('h3', {}, date(d.date)),
+    d.items.length ? d.items.map(x => row(x.start + '-' + x.end + '  ' + D.items[x.activity_id], who(x.traveler_ids)))
+                   : h('div', {className:'soft'}, 'אין פעילות מתוכננת')])));
+  view.push(card('⚖️ פשרות', p.tradeoffs.map(t => h('div', {className:'event'}, h('b', {}, s.names[t.traveler_id] + ': ' + t.issue),
+    h('div', {}, t.decision), h('div', {className:'soft'}, t.reason)))));
+  view.push(replay(s));
+  document.getElementById('view').replaceChildren(...view);
+}
+render();
+</script>
+</body>
+</html>

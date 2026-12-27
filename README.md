@@ -6,7 +6,8 @@
 
 **מה בנינו:** צוות סוכנים שמתכנן טיול קבוצתי: מציע, בודק, פוסל ומתקן. כשאי אפשר לעמוד בכל הדרישות, הוא עוצר ושואל את נועה.<br>
 **כלי ומודל:** Claude Code (Subagents), ‏Claude Sonnet ו-Python.<br>
-**איך מריצים:** מתוך `your_solution/yourProjectCode` מריצים `claude` ואז `/plan-trip s1`.
+**איך מריצים:** מתוך `your_solution/yourProjectCode` מריצים `claude` ואז `/plan-trip s1`.<br>
+**צפייה חיה:** [חדר הבקרה של הצוות](https://zippil.github.io/noa-trip-team/your_solution/yourProjectCode/dashboard.html)
 
 ## 👥 הצוות
 
