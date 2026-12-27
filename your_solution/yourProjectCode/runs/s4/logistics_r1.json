@@ -1,0 +1,41 @@
+{"jobs":[
+{"key":"budget","relaxes":["budget"],"destination":"LON","traveler_ids":["noa","dana","itai","ran","yael"],
+"transport":[
+{"transport_id":"T-LON-F2","date":"2027-03-07","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"transport_id":"T-LON-R2","date":"2027-03-11","traveler_ids":["noa","dana","itai","ran","yael"]}],
+"lodging":[{"hotel_id":"H-LON-3","check_in":"2027-03-07","check_out":"2027-03-11","rooms":[
+{"room_type":"double","traveler_ids":["noa","dana"]},
+{"room_type":"single","traveler_ids":["yael"]},
+{"room_type":"double","traveler_ids":["itai","ran"]}]}],
+"tradeoffs":[
+{"traveler_id":"noa","issue":"רצון לשקט","decision":"לודג' תקציבי בצ'לסי, שאינו מסומן כשקט","reason":"בחריגה מתקציב הקבוצה בוחרים את הזול ביותר; הלודג' ליד כביש ראשי."},
+{"traveler_id":"dana","issue":"מגבלה של 10 מדרגות","decision":"לודג' תקציבי בצ'לסי","reason":"במלון יש 6 מדרגות."}]},
+{"key":"abroad_only","relaxes":["abroad_only"],"destination":"ETH","traveler_ids":["noa","dana","itai","ran","yael"],
+"transport":[
+{"transport_id":"T-ETH-B1","date":"2027-03-07","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"transport_id":"T-ETH-B2","date":"2027-03-11","traveler_ids":["noa","dana","itai","ran","yael"]}],
+"lodging":[
+{"hotel_id":"H-ETH-1","check_in":"2027-03-07","check_out":"2027-03-11","rooms":[
+{"room_type":"double","traveler_ids":["noa","dana"]},
+{"room_type":"single","traveler_ids":["yael"]}]},
+{"hotel_id":"H-ETH-2","check_in":"2027-03-07","check_out":"2027-03-11","rooms":[
+{"room_type":"double","traveler_ids":["itai","ran"]}]}],
+"tradeoffs":[
+{"traveler_id":"noa","issue":"רצון לשקט מול רצון של איתי לחיי לילה","decision":"פיצול בין שני מלונות: נועה, דנה ויעל בריזורט \"ים סוף\", איתי ורן במלון \"הטיילת\"","reason":"\"ים סוף\" שקט ועל החוף, ו\"הטיילת\" במרכז הבילוי."},
+{"traveler_id":"itai","issue":"רצון לחיי לילה","decision":"מלון \"הטיילת\"","reason":"המלון מול הברים ורועש בערבים."},
+{"traveler_id":"dana","issue":"מגבלה של 10 מדרגות","decision":"ריזורט \"ים סוף\"","reason":"במלון 0 מדרגות וחדרים בקומת קרקע."},
+{"traveler_id":"ran","issue":"תקציב אישי של 4500","decision":"אוטובוס הלוך וחזור וחדר זוגי עם איתי","reason":"האוטובוס (120 לכיוון) זול מהטיסה (280 לכיוון)."}]},
+{"key":"everyone_travels","relaxes":["everyone_travels"],"destination":"ATH","traveler_ids":["noa","dana","itai","ran"],
+"transport":[
+{"transport_id":"T-ATH-F1","date":"2027-03-07","traveler_ids":["noa","dana","itai","ran"]},
+{"transport_id":"T-ATH-R1","date":"2027-03-11","traveler_ids":["noa","dana","itai","ran"]}],
+"lodging":[
+{"hotel_id":"H-ATH-2","check_in":"2027-03-07","check_out":"2027-03-11","rooms":[
+{"room_type":"double","traveler_ids":["noa","dana"]}]},
+{"hotel_id":"H-ATH-3","check_in":"2027-03-07","check_out":"2027-03-11","rooms":[
+{"room_type":"double","traveler_ids":["itai","ran"]}]}],
+"tradeoffs":[
+{"traveler_id":"noa","issue":"רצון לשקט","decision":"מלון \"מטרופוליס\"","reason":"אף מלון באתונה בקלט אינו מסומן כשקט."},
+{"traveler_id":"dana","issue":"מגבלה של 10 מדרגות","decision":"מלון \"מטרופוליס\" עם מעלית","reason":"במלון 3 מדרגות וכניסה במפלס הרחוב."},
+{"traveler_id":"itai","issue":"רצון לחיי לילה","decision":"הוסטל מונסטיראקי יחד עם רן","reason":"ההוסטל ליד הברים, והחדר הזוגי בו זול יותר (300 ללילה)."}]}
+]}

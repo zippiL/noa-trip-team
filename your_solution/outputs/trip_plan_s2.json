@@ -1,0 +1,290 @@
+{
+  "scenario_id": "s2",
+  "status": "feasible",
+  "destination": "ETH",
+  "traveler_ids": [
+    "noa",
+    "dana",
+    "itai",
+    "ran",
+    "yael"
+  ],
+  "transport": [
+    {
+      "transport_id": "T-ETH-B1",
+      "date": "2027-03-11",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    },
+    {
+      "transport_id": "T-ETH-B2",
+      "date": "2027-03-15",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ]
+    }
+  ],
+  "lodging": [
+    {
+      "hotel_id": "H-ETH-1",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "noa",
+            "dana"
+          ]
+        }
+      ]
+    },
+    {
+      "hotel_id": "H-ETH-2",
+      "check_in": "2027-03-11",
+      "check_out": "2027-03-15",
+      "rooms": [
+        {
+          "room_type": "double",
+          "traveler_ids": [
+            "itai",
+            "ran"
+          ]
+        },
+        {
+          "room_type": "single",
+          "traveler_ids": [
+            "yael"
+          ]
+        }
+      ]
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-03-11",
+      "items": [
+        {
+          "activity_id": "A-ETH-01",
+          "start": "13:30",
+          "end": "16:30",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-04",
+          "start": "17:00",
+          "end": "19:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "19:15",
+          "end": "20:45",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-10",
+          "start": "21:00",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-12",
+      "items": [
+        {
+          "activity_id": "A-ETH-02",
+          "start": "08:00",
+          "end": "13:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-05",
+          "start": "13:15",
+          "end": "14:45",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "13:15",
+          "end": "14:45",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-13",
+      "items": [
+        {
+          "activity_id": "A-ETH-07",
+          "start": "20:30",
+          "end": "23:30",
+          "traveler_ids": [
+            "itai"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-14",
+      "items": [
+        {
+          "activity_id": "A-ETH-08",
+          "start": "10:00",
+          "end": "12:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-06",
+          "start": "12:15",
+          "end": "13:45",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        },
+        {
+          "activity_id": "A-ETH-01",
+          "start": "14:00",
+          "end": "17:00",
+          "traveler_ids": [
+            "noa",
+            "dana",
+            "itai",
+            "ran",
+            "yael"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-03-15",
+      "items": []
+    }
+  ],
+  "documents": [],
+  "tradeoffs": [
+    {
+      "traveler_id": "noa",
+      "issue": "רצון לשקט",
+      "decision": "חדר זוגי עם דנה במלון \"ים סוף\"",
+      "reason": "המלון מסומן כשקט, על החוף ורחוק מהטיילת"
+    },
+    {
+      "traveler_id": "dana",
+      "issue": "מגבלה של עד 10 מדרגות",
+      "decision": "מלון \"ים סוף\"",
+      "reason": "0 מדרגות, חדרי קומת קרקע"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "רצון לחיי לילה",
+      "decision": "מלון \"הטיילת\", בנפרד מנועה",
+      "reason": "המלון במרכז הבילוי מול הברים"
+    },
+    {
+      "traveler_id": "ran",
+      "issue": "תקרה אישית של 3200 ש\"ח",
+      "decision": "חדר זוגי עם איתי במלון \"הטיילת\" ונסיעה באוטובוס",
+      "reason": "240 ש\"ח לאוטובוס הלוך וחזור ועוד 1400 ש\"ח חלקו בחדר ל-4 לילות, בסך הכול 1640 ש\"ח. המלון רועש בערבים"
+    },
+    {
+      "traveler_id": "yael",
+      "issue": "לינה בחדר לבד",
+      "decision": "חדר single במלון \"הטיילת\", באותו מלון עם איתי ורן",
+      "reason": "500 ש\"ח ללילה, לעומת 600 ש\"ח ל-single במלון \"ים סוף\". המלון רועש בערבים"
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "נסיעה באוטובוס במקום בטיסה",
+      "decision": "אוטובוס בשני הכיוונים",
+      "reason": "120 ש\"ח לאדם לכל כיוון לעומת 280 ש\"ח בטיסה. ההגעה ב-13:00 והיציאה חזרה ב-09:00"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "אין ארוחה בתוכנית בשבת 13.3 לאף מטייל",
+      "decision": "ארוחות בשבת באופן עצמאי",
+      "reason": "כל המסעדות ברשימה סגורות בשבת"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "אין ארוחה בתוכנית ביום שני 15.3 לאף מטייל",
+      "decision": "לא שובצה פעילות ביום האחרון",
+      "reason": "היום האחרון חייב להסתיים עד 08:00"
+    },
+    {
+      "traveler_id": "itai",
+      "issue": "חיי לילה רק בחמישי ובשבת",
+      "decision": "לא שובצו בילויי לילה בשישי ובראשון",
+      "reason": "בשישי הפעילויות מסתיימות עד 16:00, ושני ערבי בילוי שובצו בחמישי ובשבת"
+    },
+    {
+      "traveler_id": "noa",
+      "issue": "טיול הג'יפים ביום שישי אינו פעילות שקטה, ובשבת אין טבע או שקט",
+      "decision": "שקט וטבע שובצו בחמישי ובראשון (שנורקלינג, שייט, ספא), ושבת נשארת חופשית",
+      "reason": "בשבת אפשר להתחיל רק מ-19:30, ואז פתוחים רק מקומות בילוי"
+    }
+  ],
+  "budget": {
+    "total": 15010,
+    "by_category": {
+      "transport": 1200,
+      "lodging": 8400,
+      "activities": 5410,
+      "documents": 0,
+      "local_transport": 0
+    }
+  }
+}

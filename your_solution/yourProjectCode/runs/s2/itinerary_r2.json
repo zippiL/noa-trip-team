@@ -1,0 +1,70 @@
+{
+  "jobs": [
+    {
+      "key": "main",
+      "days": [
+        {
+          "date": "2027-03-11",
+          "items": [
+            {"activity_id": "A-ETH-01", "start": "13:30", "end": "16:30", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+            {"activity_id": "A-ETH-04", "start": "17:00", "end": "19:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+            {"activity_id": "A-ETH-06", "start": "19:15", "end": "20:45", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+            {"activity_id": "A-ETH-10", "start": "21:00", "end": "23:30", "traveler_ids": ["itai"]}
+          ]
+        },
+        {
+          "date": "2027-03-12",
+          "items": [
+            {"activity_id": "A-ETH-02", "start": "08:00", "end": "13:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+            {"activity_id": "A-ETH-05", "start": "13:15", "end": "14:45", "traveler_ids": ["noa", "dana", "ran", "yael"]},
+            {"activity_id": "A-ETH-06", "start": "13:15", "end": "14:45", "traveler_ids": ["itai"]}
+          ]
+        },
+        {
+          "date": "2027-03-13",
+          "items": [
+            {"activity_id": "A-ETH-07", "start": "20:30", "end": "23:30", "traveler_ids": ["itai"]}
+          ]
+        },
+        {
+          "date": "2027-03-14",
+          "items": [
+            {"activity_id": "A-ETH-08", "start": "10:00", "end": "12:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+            {"activity_id": "A-ETH-06", "start": "12:15", "end": "13:45", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+            {"activity_id": "A-ETH-01", "start": "14:00", "end": "17:00", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}
+          ]
+        },
+        {
+          "date": "2027-03-15",
+          "items": []
+        }
+      ],
+      "tradeoffs": [
+        {
+          "traveler_id": "itai",
+          "issue": "אין ארוחה בתוכנית בשבת 13.3 לאף מטייל",
+          "decision": "ארוחות בשבת באופן עצמאי",
+          "reason": "כל המסעדות ברשימה סגורות בשבת"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "אין ארוחה בתוכנית ביום שני 15.3 לאף מטייל",
+          "decision": "לא שובצה פעילות ביום האחרון",
+          "reason": "היום האחרון חייב להסתיים עד 08:00"
+        },
+        {
+          "traveler_id": "itai",
+          "issue": "חיי לילה רק בחמישי ובשבת",
+          "decision": "לא שובצו בילויי לילה בשישי ובראשון",
+          "reason": "בשישי הפעילויות מסתיימות עד 16:00, ושני ערבי בילוי שובצו בחמישי ובשבת"
+        },
+        {
+          "traveler_id": "noa",
+          "issue": "טיול הג'יפים ביום שישי אינו פעילות שקטה, ובשבת אין טבע או שקט",
+          "decision": "שקט וטבע שובצו בחמישי ובראשון (שנורקלינג, שייט, ספא), ושבת נשארת חופשית",
+          "reason": "בשבת אפשר להתחיל רק מ-19:30, ואז פתוחים רק מקומות בילוי"
+        }
+      ]
+    }
+  ]
+}

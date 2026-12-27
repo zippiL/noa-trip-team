@@ -1,0 +1,28 @@
+{
+  "main": {
+    "approved": false,
+    "vetoes": [
+      {
+        "owner": "logistics",
+        "reason": "isolation: יעל ישן/ה לבד ב-H-ETH-3, בנפרד מכולם, ונשארו 3490 ש\"ח בתקציב"
+      }
+    ],
+    "computed": {
+      "total": 14010,
+      "by_category": {
+        "transport": 1200,
+        "lodging": 7400,
+        "activities": 5410,
+        "documents": 0,
+        "local_transport": 0
+      },
+      "per_traveler": {
+        "noa": 3090,
+        "dana": 3090,
+        "itai": 2850,
+        "ran": 2690,
+        "yael": 2290
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "main": {
+    "approved": false,
+    "vetoes": [
+      {
+        "owner": "itinerary",
+        "reason": "meal: ב-2027-03-12 אין ארוחה מתאימה ל: איתי"
+      }
+    ],
+    "computed": {
+      "total": 13870,
+      "by_category": {
+        "transport": 1200,
+        "lodging": 7400,
+        "activities": 5270,
+        "documents": 0,
+        "local_transport": 0
+      },
+      "per_traveler": {
+        "noa": 3090,
+        "dana": 3090,
+        "itai": 2710,
+        "ran": 2690,
+        "yael": 2290
+      }
+    }
+  }
+}

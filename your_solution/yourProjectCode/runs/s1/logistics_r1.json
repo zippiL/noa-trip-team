@@ -1,0 +1,39 @@
+{
+  "jobs": [
+    {
+      "key": "main",
+      "relaxes": [],
+      "destination": "ETH",
+      "traveler_ids": ["noa", "dana", "itai", "ran", "yael"],
+      "transport": [
+        {"transport_id": "T-ETH-F1", "date": "2027-03-07", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]},
+        {"transport_id": "T-ETH-R2", "date": "2027-03-11", "traveler_ids": ["noa", "dana", "itai", "ran", "yael"]}
+      ],
+      "lodging": [
+        {
+          "hotel_id": "H-ETH-1",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {"room_type": "double", "traveler_ids": ["noa", "dana"]},
+            {"room_type": "single", "traveler_ids": ["yael"]}
+          ]
+        },
+        {
+          "hotel_id": "H-ETH-2",
+          "check_in": "2027-03-07",
+          "check_out": "2027-03-11",
+          "rooms": [
+            {"room_type": "double", "traveler_ids": ["itai", "ran"]}
+          ]
+        }
+      ],
+      "tradeoffs": [
+        {"traveler_id": "noa", "issue": "רצון לשקט מול רצון של איתי לחיי לילה", "decision": "לינה במלון \"ים סוף\"", "reason": "זה ריזורט שקט על החוף, רחוק מהטיילת."},
+        {"traveler_id": "itai", "issue": "רצון לחיי לילה מול רצון של נועה לשקט", "decision": "לינה במלון \"הטיילת\", בנפרד מחלק מהקבוצה", "reason": "המלון במרכז הבילוי, מול הברים."},
+        {"traveler_id": "ran", "issue": "תקציב אישי של 8000 ש\"ח, וחדר במלון רועש בערבים", "decision": "חדר זוגי עם איתי במלון \"הטיילת\"", "reason": "חדר זוגי שם עולה 700 ש\"ח ללילה, לעומת 900 ש\"ח במלון \"ים סוף\"."},
+        {"traveler_id": "dana", "issue": "מגבלה של עד 10 מדרגות", "decision": "לינה במלון \"ים סוף\"", "reason": "במלון 0 מדרגות, והחדרים בקומת קרקע."}
+      ]
+    }
+  ]
+}

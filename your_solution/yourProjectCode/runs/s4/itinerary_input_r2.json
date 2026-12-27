@@ -1,0 +1,1419 @@
+{
+  "travelers": [
+    {
+      "id": "noa",
+      "name": "נועה",
+      "passport_expires": "2030-08-01",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": [
+        "שקט",
+        "טבע"
+      ],
+      "notes": "מארגנת הטיול"
+    },
+    {
+      "id": "dana",
+      "name": "דנה",
+      "passport_expires": "2031-02-15",
+      "max_steps": 10,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": [],
+      "notes": "לא יכולה לעלות על יותר מ-10 מדרגות"
+    },
+    {
+      "id": "itai",
+      "name": "איתי",
+      "passport_expires": "2029-11-30",
+      "max_steps": null,
+      "dietary": "vegetarian",
+      "personal_budget_ils": null,
+      "wishes": [
+        "חיי לילה"
+      ],
+      "notes": "צמחוני"
+    },
+    {
+      "id": "ran",
+      "name": "רן",
+      "passport_expires": "2030-05-10",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": 4500,
+      "wishes": [],
+      "notes": "תקציב אישי מוגבל"
+    },
+    {
+      "id": "yael",
+      "name": "יעל",
+      "passport_expires": "2027-05-20",
+      "max_steps": null,
+      "dietary": null,
+      "personal_budget_ils": null,
+      "wishes": [],
+      "notes": "הדרכון פג ב-20 במאי 2027"
+    }
+  ],
+  "rules": {
+    "friday_latest_end": "16:00",
+    "saturday_earliest_start": "19:30",
+    "max_same_activity_per_traveler": 2
+  },
+  "jobs": [
+    {
+      "key": "budget",
+      "relaxes": [
+        "budget"
+      ],
+      "destination": "LON",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "dates": [
+        "2027-03-07",
+        "2027-03-08",
+        "2027-03-09",
+        "2027-03-10",
+        "2027-03-11"
+      ],
+      "first_day_earliest_start": "18:15",
+      "last_day_latest_end": "13:15",
+      "group_activity_budget": null,
+      "personal_activity_budget": {
+        "ran": 335
+      },
+      "activities": [
+        {
+          "id": "A-LON-01",
+          "city": "LON",
+          "name": "המוזיאון הבריטי",
+          "category": "culture",
+          "price_pp": 0,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "10:00",
+          "close": "17:00",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-02",
+          "city": "LON",
+          "name": "גני קיו",
+          "category": "nature",
+          "price_pp": 95,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "10:00",
+          "close": "16:30",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-03",
+          "city": "LON",
+          "name": "מגדל לונדון",
+          "category": "culture",
+          "price_pp": 190,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "10:00",
+          "close": "17:30",
+          "hours_override": {},
+          "steps": 60,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-04",
+          "city": "LON",
+          "name": "הייד פארק וגני קנסינגטון",
+          "category": "nature",
+          "price_pp": 0,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "06:00",
+          "close": "20:00",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-05",
+          "city": "LON",
+          "name": "מסעדה הודית צמחונית",
+          "category": "food",
+          "price_pp": 150,
+          "duration_min": 90,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "12:00",
+          "close": "22:30",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": true,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-06",
+          "city": "LON",
+          "name": "סטייקהאוס בפאב",
+          "category": "food",
+          "price_pp": 200,
+          "duration_min": 90,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "12:00",
+          "close": "22:30",
+          "hours_override": {},
+          "steps": 2,
+          "quiet": false,
+          "vegetarian_ok": false,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-07",
+          "city": "LON",
+          "name": "מופע בווסט אנד",
+          "category": "nightlife",
+          "price_pp": 420,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "19:30",
+          "close": "22:30",
+          "hours_override": {},
+          "steps": 6,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-08",
+          "city": "LON",
+          "name": "בר קוקטיילים בסוהו",
+          "category": "nightlife",
+          "price_pp": 130,
+          "duration_min": 150,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "20:00",
+          "close": "23:30",
+          "hours_override": {},
+          "steps": 14,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-09",
+          "city": "LON",
+          "name": "שייט בתמזה",
+          "category": "relax",
+          "price_pp": 110,
+          "duration_min": 120,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "10:00",
+          "close": "17:00",
+          "hours_override": {},
+          "steps": 5,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-LON-10",
+          "city": "LON",
+          "name": "שוק קמדן",
+          "category": "culture",
+          "price_pp": 0,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "10:00",
+          "close": "18:00",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": ""
+        }
+      ],
+      "vetoes": [],
+      "previous": {
+        "key": "budget",
+        "days": [
+          {
+            "date": "2027-03-07",
+            "items": [
+              {
+                "activity_id": "A-LON-05",
+                "start": "19:00",
+                "end": "20:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-LON-08",
+                "start": "21:00",
+                "end": "23:30",
+                "traveler_ids": [
+                  "itai"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-08",
+            "items": [
+              {
+                "activity_id": "A-LON-04",
+                "start": "09:30",
+                "end": "12:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-LON-05",
+                "start": "13:00",
+                "end": "14:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-09",
+            "items": [
+              {
+                "activity_id": "A-LON-02",
+                "start": "10:00",
+                "end": "13:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-LON-01",
+                "start": "10:00",
+                "end": "13:00",
+                "traveler_ids": [
+                  "ran"
+                ]
+              },
+              {
+                "activity_id": "A-LON-08",
+                "start": "20:00",
+                "end": "22:30",
+                "traveler_ids": [
+                  "itai"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-10",
+            "items": [
+              {
+                "activity_id": "A-LON-10",
+                "start": "10:00",
+                "end": "13:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-LON-01",
+                "start": "14:00",
+                "end": "17:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-11",
+            "items": [
+              {
+                "activity_id": "A-LON-04",
+                "start": "09:00",
+                "end": "12:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              }
+            ]
+          }
+        ],
+        "tradeoffs": [
+          {
+            "traveler_id": "itai",
+            "issue": "חיי לילה",
+            "decision": "בר בסוהו בשני ערבים בלבד, לאיתי לבד",
+            "reason": "אותה פעילות מותרת לכל היותר פעמיים; מופע ווסט אנד (420) לא שובץ"
+          },
+          {
+            "traveler_id": "dana",
+            "issue": "לא משתתפת בבר בסוהו",
+            "decision": "לא שובצה",
+            "reason": "14 מדרגות, מעל המגבלה של 10"
+          },
+          {
+            "traveler_id": "ran",
+            "issue": "תקציב פעילויות של 335",
+            "decision": "ארוחה בתשלום אחת בלבד (150), שאר הפעילויות חינם; לא משתתף בגני קיו ובארוחה של 07.03",
+            "reason": "שמירה על התקציב האישי עם מרווח"
+          },
+          {
+            "traveler_id": "ran",
+            "issue": "אין ארוחה בתוכנית ב-07.03",
+            "decision": "ארוחה על חשבון עצמאי מחוץ לתוכנית",
+            "reason": "תקציב הפעילויות המוגבל"
+          },
+          {
+            "traveler_id": "noa",
+            "issue": "אין ארוחה בתוכנית ב-09.03, ב-10.03 וב-11.03 (לכל הקבוצה)",
+            "decision": "ארוחות באופן חופשי",
+            "reason": "המסעדה הצמחונית כבר שובצה פעמיים, והסטייקהאוס אינו מתאים לאיתי"
+          }
+        ]
+      }
+    },
+    {
+      "key": "abroad_only",
+      "relaxes": [
+        "abroad_only"
+      ],
+      "destination": "ETH",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran",
+        "yael"
+      ],
+      "dates": [
+        "2027-03-07",
+        "2027-03-08",
+        "2027-03-09",
+        "2027-03-10",
+        "2027-03-11"
+      ],
+      "first_day_earliest_start": "13:30",
+      "last_day_latest_end": "08:00",
+      "group_activity_budget": 7000,
+      "personal_activity_budget": {
+        "ran": 2860
+      },
+      "activities": [
+        {
+          "id": "A-ETH-01",
+          "city": "ETH",
+          "name": "שנורקלינג בשמורת חוף האלמוגים",
+          "category": "nature",
+          "price_pp": 45,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "08:30",
+          "close": "17:00",
+          "hours_override": {},
+          "steps": 8,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": "פתוח גם בשבת"
+        },
+        {
+          "id": "A-ETH-02",
+          "city": "ETH",
+          "name": "טיול ג'יפים בהרי אילת",
+          "category": "nature",
+          "price_pp": 220,
+          "duration_min": 300,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "open": "08:00",
+          "close": "17:00",
+          "hours_override": {
+            "fri": [
+              "08:00",
+              "14:00"
+            ]
+          },
+          "steps": 2,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": "יציאה אחת ביום, 08:00"
+        },
+        {
+          "id": "A-ETH-03",
+          "city": "ETH",
+          "name": "המצפה התת-ימי",
+          "category": "culture",
+          "price_pp": 95,
+          "duration_min": 120,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "open": "09:00",
+          "close": "16:00",
+          "hours_override": {
+            "fri": [
+              "09:00",
+              "13:00"
+            ]
+          },
+          "steps": 40,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": "מדרגות ספירלה"
+        },
+        {
+          "id": "A-ETH-04",
+          "city": "ETH",
+          "name": "שייט שקיעה בים סוף",
+          "category": "relax",
+          "price_pp": 120,
+          "duration_min": 120,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "open": "17:00",
+          "close": "19:00",
+          "hours_override": {},
+          "steps": 6,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-ETH-05",
+          "city": "ETH",
+          "name": "מסעדת דגים \"הנמל\"",
+          "category": "food",
+          "price_pp": 180,
+          "duration_min": 90,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "open": "12:00",
+          "close": "23:00",
+          "hours_override": {
+            "fri": [
+              "12:00",
+              "15:00"
+            ]
+          },
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": false,
+          "notes": ""
+        },
+        {
+          "id": "A-ETH-06",
+          "city": "ETH",
+          "name": "מסעדה צמחונית \"הפרדס\"",
+          "category": "food",
+          "price_pp": 140,
+          "duration_min": 90,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "open": "12:00",
+          "close": "22:00",
+          "hours_override": {
+            "fri": [
+              "12:00",
+              "15:00"
+            ]
+          },
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": true,
+          "notes": "סגורה בשבת"
+        },
+        {
+          "id": "A-ETH-07",
+          "city": "ETH",
+          "name": "בר ומועדון \"אלמוג\"",
+          "category": "nightlife",
+          "price_pp": 90,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "20:30",
+          "close": "23:30",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": "פתוח גם בשבת בערב"
+        },
+        {
+          "id": "A-ETH-08",
+          "city": "ETH",
+          "name": "ספא ובריכת מים מינרליים",
+          "category": "relax",
+          "price_pp": 160,
+          "duration_min": 120,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "open": "10:00",
+          "close": "18:00",
+          "hours_override": {
+            "fri": [
+              "10:00",
+              "14:00"
+            ]
+          },
+          "steps": 0,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-ETH-09",
+          "city": "ETH",
+          "name": "מסעדת בשרים \"האש\"",
+          "category": "food",
+          "price_pp": 220,
+          "duration_min": 90,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri"
+          ],
+          "open": "12:00",
+          "close": "23:00",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": false,
+          "notes": ""
+        },
+        {
+          "id": "A-ETH-10",
+          "city": "ETH",
+          "name": "ברים בטיילת - ערב קוקטיילים",
+          "category": "nightlife",
+          "price_pp": 110,
+          "duration_min": 150,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "21:00",
+          "close": "23:30",
+          "hours_override": {},
+          "steps": 2,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": ""
+        }
+      ],
+      "vetoes": [
+        "meal: ב-2027-03-09 אין ארוחה מתאימה ל: איתי",
+        "meal: ב-2027-03-10 אין ארוחה מתאימה ל: איתי"
+      ],
+      "previous": {
+        "key": "abroad_only",
+        "days": [
+          {
+            "date": "2027-03-07",
+            "items": [
+              {
+                "activity_id": "A-ETH-08",
+                "start": "14:00",
+                "end": "16:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-06",
+                "start": "19:00",
+                "end": "20:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-07",
+                "start": "20:30",
+                "end": "23:30",
+                "traveler_ids": [
+                  "itai"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-08",
+            "items": [
+              {
+                "activity_id": "A-ETH-01",
+                "start": "09:00",
+                "end": "12:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-06",
+                "start": "13:00",
+                "end": "14:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-04",
+                "start": "17:00",
+                "end": "19:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-10",
+                "start": "21:00",
+                "end": "23:30",
+                "traveler_ids": [
+                  "itai"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-09",
+            "items": [
+              {
+                "activity_id": "A-ETH-02",
+                "start": "08:00",
+                "end": "13:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-05",
+                "start": "19:00",
+                "end": "20:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-10",
+                "start": "21:00",
+                "end": "23:30",
+                "traveler_ids": [
+                  "itai"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-10",
+            "items": [
+              {
+                "activity_id": "A-ETH-01",
+                "start": "09:00",
+                "end": "12:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-05",
+                "start": "13:00",
+                "end": "14:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "ran",
+                  "yael"
+                ]
+              },
+              {
+                "activity_id": "A-ETH-07",
+                "start": "20:30",
+                "end": "23:30",
+                "traveler_ids": [
+                  "itai",
+                  "dana"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-11",
+            "items": []
+          }
+        ],
+        "tradeoffs": [
+          {
+            "traveler_id": "noa",
+            "issue": "אין פעילות ואין ארוחה ב-11.03 (לכל הקבוצה)",
+            "decision": "היום נשאר ריק",
+            "reason": "צריך לסיים עד 08:00, ואף פעילות לא נכנסת בחלון הזה"
+          },
+          {
+            "traveler_id": "itai",
+            "issue": "אין ארוחה בתוכנית ב-09.03 וב-10.03",
+            "decision": "ארוחה עצמאית; שאר הקבוצה במסעדת הדגים",
+            "reason": "המסעדה הצמחונית היחידה כבר שובצה פעמיים"
+          },
+          {
+            "traveler_id": "itai",
+            "issue": "אין חיי לילה ב-11.03",
+            "decision": "חיי לילה בארבעת הערבים האחרים",
+            "reason": "היום האחרון מסתיים ב-08:00"
+          },
+          {
+            "traveler_id": "noa",
+            "issue": "ספא רק ביום הראשון",
+            "decision": "ספא לנועה ולדנה בלבד",
+            "reason": "שמירה על התקציב הקבוצתי"
+          }
+        ]
+      }
+    },
+    {
+      "key": "everyone_travels",
+      "relaxes": [
+        "everyone_travels"
+      ],
+      "destination": "ATH",
+      "traveler_ids": [
+        "noa",
+        "dana",
+        "itai",
+        "ran"
+      ],
+      "dates": [
+        "2027-03-07",
+        "2027-03-08",
+        "2027-03-09",
+        "2027-03-10",
+        "2027-03-11"
+      ],
+      "first_day_earliest_start": "10:15",
+      "last_day_latest_end": "06:30",
+      "group_activity_budget": 7860,
+      "personal_activity_budget": {
+        "ran": 2475
+      },
+      "activities": [
+        {
+          "id": "A-ATH-01",
+          "city": "ATH",
+          "name": "האקרופוליס",
+          "category": "culture",
+          "price_pp": 150,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "08:30",
+          "close": "17:00",
+          "hours_override": {},
+          "steps": 220,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": "טיפוס על מדרגות אבן"
+        },
+        {
+          "id": "A-ATH-02",
+          "city": "ATH",
+          "name": "מוזיאון האקרופוליס",
+          "category": "culture",
+          "price_pp": 85,
+          "duration_min": 120,
+          "days": [
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat",
+            "sun"
+          ],
+          "open": "09:00",
+          "close": "17:00",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": "סגור בימי שני"
+        },
+        {
+          "id": "A-ATH-03",
+          "city": "ATH",
+          "name": "סיור רגלי בפלאקה ובמונסטיראקי",
+          "category": "culture",
+          "price_pp": 0,
+          "duration_min": 150,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "10:00",
+          "close": "18:00",
+          "hours_override": {},
+          "steps": 14,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-ATH-04",
+          "city": "ATH",
+          "name": "הר ליקבטוס (רכבל)",
+          "category": "nature",
+          "price_pp": 60,
+          "duration_min": 120,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "09:00",
+          "close": "22:00",
+          "hours_override": {},
+          "steps": 8,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-ATH-05",
+          "city": "ATH",
+          "name": "מקדש פוסידון בסאוניון",
+          "category": "nature",
+          "price_pp": 170,
+          "duration_min": 300,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "09:00",
+          "close": "18:00",
+          "hours_override": {},
+          "steps": 34,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": "סיור ממוקד, טיפוס לראש הגבעה"
+        },
+        {
+          "id": "A-ATH-06",
+          "city": "ATH",
+          "name": "טברנה \"פלאקה\"",
+          "category": "food",
+          "price_pp": 160,
+          "duration_min": 90,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "12:00",
+          "close": "23:00",
+          "hours_override": {},
+          "steps": 5,
+          "quiet": false,
+          "vegetarian_ok": true,
+          "notes": ""
+        },
+        {
+          "id": "A-ATH-07",
+          "city": "ATH",
+          "name": "גריל \"סוולקי\"",
+          "category": "food",
+          "price_pp": 110,
+          "duration_min": 60,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "11:00",
+          "close": "23:00",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": false,
+          "notes": ""
+        },
+        {
+          "id": "A-ATH-08",
+          "city": "ATH",
+          "name": "ברים בגזי",
+          "category": "nightlife",
+          "price_pp": 100,
+          "duration_min": 180,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "20:30",
+          "close": "23:30",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-ATH-09",
+          "city": "ATH",
+          "name": "חמאם היסטורי וספא",
+          "category": "relax",
+          "price_pp": 140,
+          "duration_min": 120,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "10:00",
+          "close": "19:00",
+          "hours_override": {},
+          "steps": 9,
+          "quiet": true,
+          "vegetarian_ok": null,
+          "notes": ""
+        },
+        {
+          "id": "A-ATH-10",
+          "city": "ATH",
+          "name": "ארוחת גג עם נוף לאקרופוליס",
+          "category": "food",
+          "price_pp": 200,
+          "duration_min": 90,
+          "days": [
+            "sun",
+            "mon",
+            "tue",
+            "wed",
+            "thu",
+            "fri",
+            "sat"
+          ],
+          "open": "18:00",
+          "close": "23:00",
+          "hours_override": {},
+          "steps": 0,
+          "quiet": false,
+          "vegetarian_ok": true,
+          "notes": "יש מעלית"
+        }
+      ],
+      "vetoes": [],
+      "previous": {
+        "key": "everyone_travels",
+        "days": [
+          {
+            "date": "2027-03-07",
+            "items": [
+              {
+                "activity_id": "A-ATH-03",
+                "start": "11:00",
+                "end": "13:30",
+                "traveler_ids": [
+                  "noa",
+                  "itai",
+                  "ran"
+                ]
+              },
+              {
+                "activity_id": "A-ATH-04",
+                "start": "11:00",
+                "end": "13:00",
+                "traveler_ids": [
+                  "dana"
+                ]
+              },
+              {
+                "activity_id": "A-ATH-06",
+                "start": "14:00",
+                "end": "15:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran"
+                ]
+              },
+              {
+                "activity_id": "A-ATH-08",
+                "start": "20:30",
+                "end": "23:30",
+                "traveler_ids": [
+                  "itai",
+                  "dana"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-08",
+            "items": [
+              {
+                "activity_id": "A-ATH-04",
+                "start": "10:00",
+                "end": "12:00",
+                "traveler_ids": [
+                  "noa",
+                  "itai",
+                  "ran"
+                ]
+              },
+              {
+                "activity_id": "A-ATH-09",
+                "start": "10:00",
+                "end": "12:00",
+                "traveler_ids": [
+                  "dana"
+                ]
+              },
+              {
+                "activity_id": "A-ATH-06",
+                "start": "13:00",
+                "end": "14:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran"
+                ]
+              },
+              {
+                "activity_id": "A-ATH-08",
+                "start": "20:30",
+                "end": "23:30",
+                "traveler_ids": [
+                  "itai"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-09",
+            "items": [
+              {
+                "activity_id": "A-ATH-02",
+                "start": "10:00",
+                "end": "12:00",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran"
+                ]
+              },
+              {
+                "activity_id": "A-ATH-10",
+                "start": "19:00",
+                "end": "20:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-10",
+            "items": [
+              {
+                "activity_id": "A-ATH-09",
+                "start": "10:00",
+                "end": "12:00",
+                "traveler_ids": [
+                  "noa"
+                ]
+              },
+              {
+                "activity_id": "A-ATH-10",
+                "start": "19:00",
+                "end": "20:30",
+                "traveler_ids": [
+                  "noa",
+                  "dana",
+                  "itai",
+                  "ran"
+                ]
+              }
+            ]
+          },
+          {
+            "date": "2027-03-11",
+            "items": []
+          }
+        ],
+        "tradeoffs": [
+          {
+            "traveler_id": "noa",
+            "issue": "אין פעילות ואין ארוחה ב-11.03 (לכל הקבוצה)",
+            "decision": "היום נשאר ריק",
+            "reason": "צריך לסיים עד 06:30, ואף פעילות לא פתוחה בשעה הזו"
+          },
+          {
+            "traveler_id": "dana",
+            "issue": "לא משתתפת בסיור בפלאקה",
+            "decision": "רכבל ליקבטוס במקום",
+            "reason": "בסיור 14 מדרגות, מעל המגבלה של 10"
+          },
+          {
+            "traveler_id": "itai",
+            "issue": "חיי לילה",
+            "decision": "ברים בגזי בשני ערבים בלבד",
+            "reason": "אותה פעילות מותרת לכל היותר פעמיים, ואין פעילות לילה אחרת"
+          }
+        ]
+      }
+    }
+  ]
+}

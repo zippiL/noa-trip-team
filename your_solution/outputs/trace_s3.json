@@ -1,0 +1,93 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "פותח את s3: שער היתכנות, אחר כך לוגיסטיקה, תקציב פעילויות, מסלול ובקרה",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "auditor",
+    "action": "approve",
+    "summary": "ETH: אפשרי, מינימום 6240 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "ATH: passport: הדרכון של יעל תקף עד 2027-05-20, נדרש עד 2027-06-25",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "auditor",
+    "action": "approve",
+    "summary": "LON: אפשרי, מינימום 21305 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "logistics",
+    "action": "propose",
+    "summary": "תוכנית: ETH: T-ETH-F1, T-ETH-R2; מלונות H-ETH-1, H-ETH-2",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "תוכנית: 16 פעילויות",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "תוכנית (itinerary): meal: ב-2027-03-22 אין ארוחה מתאימה ל: איתי",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "תוכנית (itinerary): meal: ב-2027-03-24 אין ארוחה מתאימה ל: איתי",
+    "round": 1
+  },
+  {
+    "step": 9,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "תוכנית (itinerary): meal: ב-2027-03-25 אין ארוחה מתאימה ל: איתי",
+    "round": 1
+  },
+  {
+    "step": 10,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "מחזיר את המסלול לתיקון אצל סוכן המסלול עם רשימת הפסילות",
+    "round": 2
+  },
+  {
+    "step": 11,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "תיקן את המסלול לפי הפסילות",
+    "round": 2
+  },
+  {
+    "step": 12,
+    "agent": "auditor",
+    "action": "approve",
+    "summary": "תוכנית: אושרה, עלות 20490 ש\"ח",
+    "round": 2
+  },
+  {
+    "step": 13,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "התוכנית מוכנה",
+    "round": 2
+  }
+]

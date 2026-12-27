@@ -1,0 +1,36 @@
+{
+  "main": {
+    "approved": false,
+    "vetoes": [
+      {
+        "owner": "itinerary",
+        "reason": "meal: ב-2027-03-22 אין ארוחה מתאימה ל: איתי"
+      },
+      {
+        "owner": "itinerary",
+        "reason": "meal: ב-2027-03-24 אין ארוחה מתאימה ל: איתי"
+      },
+      {
+        "owner": "itinerary",
+        "reason": "meal: ב-2027-03-25 אין ארוחה מתאימה ל: איתי"
+      }
+    ],
+    "computed": {
+      "total": 20070,
+      "by_category": {
+        "transport": 2800,
+        "lodging": 8800,
+        "activities": 8470,
+        "documents": 0,
+        "local_transport": 0
+      },
+      "per_traveler": {
+        "noa": 4090,
+        "dana": 4090,
+        "itai": 3510,
+        "ran": 3690,
+        "yael": 4690
+      }
+    }
+  }
+}

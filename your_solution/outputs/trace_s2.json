@@ -1,0 +1,100 @@
+[
+  {
+    "step": 1,
+    "agent": "travel_agent",
+    "action": "propose",
+    "summary": "פותח את s2: שער היתכנות, אחר כך לוגיסטיקה, תקציב פעילויות, מסלול ובקרה",
+    "round": 1
+  },
+  {
+    "step": 2,
+    "agent": "auditor",
+    "action": "approve",
+    "summary": "ETH: אפשרי, מינימום 6240 ש\"ח",
+    "round": 1
+  },
+  {
+    "step": 3,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "ATH: passport: הדרכון של יעל תקף עד 2027-05-20, נדרש עד 2027-06-15",
+    "round": 1
+  },
+  {
+    "step": 4,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "LON: budget: המינימום האפשרי 21305 ש\"ח גדול מתקציב הקבוצה 17500; budget: המינימום האפשרי לרן הוא 4165 ש\"ח, מעל התקרה 3200",
+    "round": 1
+  },
+  {
+    "step": 5,
+    "agent": "logistics",
+    "action": "propose",
+    "summary": "תוכנית: ETH: T-ETH-B1, T-ETH-B2; מלונות H-ETH-1, H-ETH-2, H-ETH-3",
+    "round": 1
+  },
+  {
+    "step": 6,
+    "agent": "itinerary",
+    "action": "propose",
+    "summary": "תוכנית: 10 פעילויות",
+    "round": 1
+  },
+  {
+    "step": 7,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "תוכנית (itinerary): meal: ב-2027-03-12 אין ארוחה מתאימה ל: איתי",
+    "round": 1
+  },
+  {
+    "step": 8,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "מחזיר את המסלול לתיקון אצל סוכן המסלול עם רשימת הפסילות",
+    "round": 2
+  },
+  {
+    "step": 9,
+    "agent": "itinerary",
+    "action": "revise",
+    "summary": "תיקן את המסלול לפי הפסילות",
+    "round": 2
+  },
+  {
+    "step": 10,
+    "agent": "auditor",
+    "action": "veto",
+    "summary": "תוכנית (logistics): isolation: יעל ישן/ה לבד ב-H-ETH-3, בנפרד מכולם, ונשארו 3490 ש\"ח בתקציב",
+    "round": 2
+  },
+  {
+    "step": 11,
+    "agent": "travel_agent",
+    "action": "revise",
+    "summary": "מחזיר את הלינה לתיקון אצל סוכן הלוגיסטיקה",
+    "round": 3
+  },
+  {
+    "step": 12,
+    "agent": "logistics",
+    "action": "revise",
+    "summary": "ETH: T-ETH-B1, T-ETH-B2; מלונות H-ETH-1, H-ETH-2",
+    "round": 3
+  },
+  {
+    "step": 13,
+    "agent": "auditor",
+    "action": "approve",
+    "summary": "תוכנית: אושרה, עלות 15010 ש\"ח",
+    "round": 3
+  },
+  {
+    "step": 14,
+    "agent": "travel_agent",
+    "action": "approve",
+    "summary": "התוכנית מוכנה",
+    "round": 3
+  }
+]

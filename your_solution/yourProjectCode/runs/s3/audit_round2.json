@@ -1,0 +1,23 @@
+{
+  "main": {
+    "approved": true,
+    "vetoes": [],
+    "computed": {
+      "total": 20490,
+      "by_category": {
+        "transport": 2800,
+        "lodging": 8800,
+        "activities": 8890,
+        "documents": 0,
+        "local_transport": 0
+      },
+      "per_traveler": {
+        "noa": 4090,
+        "dana": 4090,
+        "itai": 3930,
+        "ran": 3690,
+        "yael": 4690
+      }
+    }
+  }
+}

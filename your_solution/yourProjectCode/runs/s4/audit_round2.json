@@ -1,0 +1,64 @@
+{
+  "budget": {
+    "approved": true,
+    "vetoes": [],
+    "computed": {
+      "total": 23295,
+      "by_category": {
+        "transport": 13500,
+        "lodging": 5680,
+        "activities": 1990,
+        "documents": 375,
+        "local_transport": 1750
+      },
+      "per_traveler": {
+        "noa": 4560,
+        "dana": 4560,
+        "itai": 4820,
+        "ran": 4315,
+        "yael": 5040
+      }
+    }
+  },
+  "abroad_only": {
+    "approved": true,
+    "vetoes": [],
+    "computed": {
+      "total": 16080,
+      "by_category": {
+        "transport": 1200,
+        "lodging": 8800,
+        "activities": 6080,
+        "documents": 0,
+        "local_transport": 0
+      },
+      "per_traveler": {
+        "noa": 3270,
+        "dana": 3360,
+        "itai": 3030,
+        "ran": 2710,
+        "yael": 3710
+      }
+    }
+  },
+  "everyone_travels": {
+    "approved": true,
+    "vetoes": [],
+    "computed": {
+      "total": 13180,
+      "by_category": {
+        "transport": 5200,
+        "lodging": 3440,
+        "activities": 4040,
+        "documents": 0,
+        "local_transport": 500
+      },
+      "per_traveler": {
+        "noa": 3550,
+        "dana": 3650,
+        "itai": 3090,
+        "ran": 2890
+      }
+    }
+  }
+}

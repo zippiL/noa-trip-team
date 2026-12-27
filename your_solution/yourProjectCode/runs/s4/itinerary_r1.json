@@ -1,0 +1,89 @@
+{"jobs":[
+{"key":"budget","days":[
+{"date":"2027-03-07","items":[
+{"activity_id":"A-LON-05","start":"19:00","end":"20:30","traveler_ids":["noa","dana","itai","yael"]},
+{"activity_id":"A-LON-08","start":"21:00","end":"23:30","traveler_ids":["itai"]}
+]},
+{"date":"2027-03-08","items":[
+{"activity_id":"A-LON-04","start":"09:30","end":"12:30","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-LON-05","start":"13:00","end":"14:30","traveler_ids":["noa","dana","itai","ran","yael"]}
+]},
+{"date":"2027-03-09","items":[
+{"activity_id":"A-LON-02","start":"10:00","end":"13:00","traveler_ids":["noa","dana","itai","yael"]},
+{"activity_id":"A-LON-01","start":"10:00","end":"13:00","traveler_ids":["ran"]},
+{"activity_id":"A-LON-08","start":"20:00","end":"22:30","traveler_ids":["itai"]}
+]},
+{"date":"2027-03-10","items":[
+{"activity_id":"A-LON-10","start":"10:00","end":"13:00","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-LON-01","start":"14:00","end":"17:00","traveler_ids":["noa","dana","itai","ran","yael"]}
+]},
+{"date":"2027-03-11","items":[
+{"activity_id":"A-LON-04","start":"09:00","end":"12:00","traveler_ids":["noa","dana","itai","ran","yael"]}
+]}
+],
+"tradeoffs":[
+{"traveler_id":"itai","issue":"חיי לילה","decision":"בר בסוהו בשני ערבים בלבד, לאיתי לבד","reason":"אותה פעילות מותרת לכל היותר פעמיים; מופע ווסט אנד (420) לא שובץ"},
+{"traveler_id":"dana","issue":"לא משתתפת בבר בסוהו","decision":"לא שובצה","reason":"14 מדרגות, מעל המגבלה של 10"},
+{"traveler_id":"ran","issue":"תקציב פעילויות של 335","decision":"ארוחה בתשלום אחת בלבד (150), שאר הפעילויות חינם; לא משתתף בגני קיו ובארוחה של 07.03","reason":"שמירה על התקציב האישי עם מרווח"},
+{"traveler_id":"ran","issue":"אין ארוחה בתוכנית ב-07.03","decision":"ארוחה על חשבון עצמאי מחוץ לתוכנית","reason":"תקציב הפעילויות המוגבל"},
+{"traveler_id":"noa","issue":"אין ארוחה בתוכנית ב-09.03, ב-10.03 וב-11.03 (לכל הקבוצה)","decision":"ארוחות באופן חופשי","reason":"המסעדה הצמחונית כבר שובצה פעמיים, והסטייקהאוס אינו מתאים לאיתי"}
+]},
+{"key":"abroad_only","days":[
+{"date":"2027-03-07","items":[
+{"activity_id":"A-ETH-08","start":"14:00","end":"16:00","traveler_ids":["noa","dana"]},
+{"activity_id":"A-ETH-06","start":"19:00","end":"20:30","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-ETH-07","start":"20:30","end":"23:30","traveler_ids":["itai"]}
+]},
+{"date":"2027-03-08","items":[
+{"activity_id":"A-ETH-01","start":"09:00","end":"12:00","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-ETH-06","start":"13:00","end":"14:30","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-ETH-04","start":"17:00","end":"19:00","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-ETH-10","start":"21:00","end":"23:30","traveler_ids":["itai"]}
+]},
+{"date":"2027-03-09","items":[
+{"activity_id":"A-ETH-02","start":"08:00","end":"13:00","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-ETH-05","start":"19:00","end":"20:30","traveler_ids":["noa","dana","ran","yael"]},
+{"activity_id":"A-ETH-10","start":"21:00","end":"23:30","traveler_ids":["itai"]}
+]},
+{"date":"2027-03-10","items":[
+{"activity_id":"A-ETH-01","start":"09:00","end":"12:00","traveler_ids":["noa","dana","itai","ran","yael"]},
+{"activity_id":"A-ETH-05","start":"13:00","end":"14:30","traveler_ids":["noa","dana","ran","yael"]},
+{"activity_id":"A-ETH-07","start":"20:30","end":"23:30","traveler_ids":["itai","dana"]}
+]},
+{"date":"2027-03-11","items":[]}
+],
+"tradeoffs":[
+{"traveler_id":"noa","issue":"אין פעילות ואין ארוחה ב-11.03 (לכל הקבוצה)","decision":"היום נשאר ריק","reason":"צריך לסיים עד 08:00, ואף פעילות לא נכנסת בחלון הזה"},
+{"traveler_id":"itai","issue":"אין ארוחה בתוכנית ב-09.03 וב-10.03","decision":"ארוחה עצמאית; שאר הקבוצה במסעדת הדגים","reason":"המסעדה הצמחונית היחידה כבר שובצה פעמיים"},
+{"traveler_id":"itai","issue":"אין חיי לילה ב-11.03","decision":"חיי לילה בארבעת הערבים האחרים","reason":"היום האחרון מסתיים ב-08:00"},
+{"traveler_id":"noa","issue":"ספא רק ביום הראשון","decision":"ספא לנועה ולדנה בלבד","reason":"שמירה על התקציב הקבוצתי"}
+]},
+{"key":"everyone_travels","days":[
+{"date":"2027-03-07","items":[
+{"activity_id":"A-ATH-03","start":"11:00","end":"13:30","traveler_ids":["noa","itai","ran"]},
+{"activity_id":"A-ATH-04","start":"11:00","end":"13:00","traveler_ids":["dana"]},
+{"activity_id":"A-ATH-06","start":"14:00","end":"15:30","traveler_ids":["noa","dana","itai","ran"]},
+{"activity_id":"A-ATH-08","start":"20:30","end":"23:30","traveler_ids":["itai","dana"]}
+]},
+{"date":"2027-03-08","items":[
+{"activity_id":"A-ATH-04","start":"10:00","end":"12:00","traveler_ids":["noa","itai","ran"]},
+{"activity_id":"A-ATH-09","start":"10:00","end":"12:00","traveler_ids":["dana"]},
+{"activity_id":"A-ATH-06","start":"13:00","end":"14:30","traveler_ids":["noa","dana","itai","ran"]},
+{"activity_id":"A-ATH-08","start":"20:30","end":"23:30","traveler_ids":["itai"]}
+]},
+{"date":"2027-03-09","items":[
+{"activity_id":"A-ATH-02","start":"10:00","end":"12:00","traveler_ids":["noa","dana","itai","ran"]},
+{"activity_id":"A-ATH-10","start":"19:00","end":"20:30","traveler_ids":["noa","dana","itai","ran"]}
+]},
+{"date":"2027-03-10","items":[
+{"activity_id":"A-ATH-09","start":"10:00","end":"12:00","traveler_ids":["noa"]},
+{"activity_id":"A-ATH-10","start":"19:00","end":"20:30","traveler_ids":["noa","dana","itai","ran"]}
+]},
+{"date":"2027-03-11","items":[]}
+],
+"tradeoffs":[
+{"traveler_id":"noa","issue":"אין פעילות ואין ארוחה ב-11.03 (לכל הקבוצה)","decision":"היום נשאר ריק","reason":"צריך לסיים עד 06:30, ואף פעילות לא פתוחה בשעה הזו"},
+{"traveler_id":"dana","issue":"לא משתתפת בסיור בפלאקה","decision":"רכבל ליקבטוס במקום","reason":"בסיור 14 מדרגות, מעל המגבלה של 10"},
+{"traveler_id":"itai","issue":"חיי לילה","decision":"ברים בגזי בשני ערבים בלבד","reason":"אותה פעילות מותרת לכל היותר פעמיים, ואין פעילות לילה אחרת"}
+]}
+]}

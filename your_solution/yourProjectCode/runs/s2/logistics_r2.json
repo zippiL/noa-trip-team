@@ -1,0 +1,17 @@
+{"jobs":[{"key":"main","relaxes":[],"destination":"ETH","traveler_ids":["noa","dana","itai","ran","yael"],
+ "transport":[
+  {"transport_id":"T-ETH-B1","date":"2027-03-11","traveler_ids":["noa","dana","itai","ran","yael"]},
+  {"transport_id":"T-ETH-B2","date":"2027-03-15","traveler_ids":["noa","dana","itai","ran","yael"]}
+ ],
+ "lodging":[
+  {"hotel_id":"H-ETH-1","check_in":"2027-03-11","check_out":"2027-03-15","rooms":[{"room_type":"double","traveler_ids":["noa","dana"]}]},
+  {"hotel_id":"H-ETH-2","check_in":"2027-03-11","check_out":"2027-03-15","rooms":[{"room_type":"double","traveler_ids":["itai","ran"]},{"room_type":"single","traveler_ids":["yael"]}]}
+ ],
+ "tradeoffs":[
+  {"traveler_id":"noa","issue":"רצון לשקט","decision":"חדר זוגי עם דנה במלון \"ים סוף\"","reason":"המלון מסומן כשקט, על החוף ורחוק מהטיילת"},
+  {"traveler_id":"dana","issue":"מגבלה של עד 10 מדרגות","decision":"מלון \"ים סוף\"","reason":"0 מדרגות, חדרי קומת קרקע"},
+  {"traveler_id":"itai","issue":"רצון לחיי לילה","decision":"מלון \"הטיילת\", בנפרד מנועה","reason":"המלון במרכז הבילוי מול הברים"},
+  {"traveler_id":"ran","issue":"תקרה אישית של 3200 ש\"ח","decision":"חדר זוגי עם איתי במלון \"הטיילת\" ונסיעה באוטובוס","reason":"240 ש\"ח לאוטובוס הלוך וחזור ועוד 1400 ש\"ח חלקו בחדר ל-4 לילות, בסך הכול 1640 ש\"ח. המלון רועש בערבים"},
+  {"traveler_id":"yael","issue":"לינה בחדר לבד","decision":"חדר single במלון \"הטיילת\", באותו מלון עם איתי ורן","reason":"500 ש\"ח ללילה, לעומת 600 ש\"ח ל-single במלון \"ים סוף\". המלון רועש בערבים"},
+  {"traveler_id":"noa","issue":"נסיעה באוטובוס במקום בטיסה","decision":"אוטובוס בשני הכיוונים","reason":"120 ש\"ח לאדם לכל כיוון לעומת 280 ש\"ח בטיסה. ההגעה ב-13:00 והיציאה חזרה ב-09:00"}
+ ]}]}
